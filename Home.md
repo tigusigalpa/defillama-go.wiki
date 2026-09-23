@@ -67,7 +67,6 @@ Go `1.22` or later is required.[2]
 | [Error Handling and Reliability](Error-Handling-and-Reliability) | Typed errors, rate limits, retries, contexts, and safe logging. |
 | [API Reference](API-Reference) | Complete operation-to-method index for all 132 routes. |
 | [Development](Development) | Local checks, contributions, route-generation rules, and security reporting. |
-| [Wiki Installation](Wiki-Installation) | Copy this page set into the repository's GitHub Wiki. |
 
 ## Client design at a glance
 
