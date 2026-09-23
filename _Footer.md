@@ -1,0 +1,1 @@
+`defillama-go` is an MIT-licensed Go client for the [DefiLlama API](https://defillama.com/). For endpoint semantics and API-plan details, consult the [official DefiLlama API reference](https://api-docs.defillama.com/).
